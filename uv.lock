@@ -50,7 +50,7 @@ dev = [
 requires-dist = [
     { name = "basedpyright", marker = "extra == 'dev'", specifier = "==1.40.2" },
     { name = "beautifulsoup4", specifier = "==4.15.0" },
-    { name = "cachetools", specifier = "==8.0.2" },
+    { name = "cachetools", specifier = "==8.0.3" },
     { name = "deluge-web-client", specifier = "==2.1.2" },
     { name = "flask", specifier = "==3.1.3" },
     { name = "flask-executor", specifier = "==1.0.0" },
@@ -62,15 +62,15 @@ requires-dist = [
     { name = "pre-commit", marker = "extra == 'dev'", specifier = "==4.7.0" },
     { name = "pytest", marker = "extra == 'dev'", specifier = "==9.2.0" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = "==7.1.0" },
-    { name = "pytest-env", marker = "extra == 'dev'", specifier = "==1.8.7" },
+    { name = "pytest-env", marker = "extra == 'dev'", specifier = "==1.8.8" },
     { name = "pytest-flask", marker = "extra == 'dev'", specifier = "==1.3.0" },
-    { name = "qbittorrent-api", specifier = "==2026.10.1" },
+    { name = "qbittorrent-api", specifier = "==2026.11.0" },
     { name = "requests", specifier = "==2.34.2" },
     { name = "requests-mock", marker = "extra == 'dev'", specifier = "==1.12.1" },
     { name = "ruff", marker = "extra == 'dev'", specifier = "==0.17.6" },
     { name = "transmission-rpc", specifier = "==7.0.12" },
     { name = "types-cachetools", marker = "extra == 'dev'", specifier = "==7.0.0.20260713" },
-    { name = "types-gunicorn", marker = "extra == 'dev'", specifier = "==26.2.0.20261008" },
+    { name = "types-gunicorn", marker = "extra == 'dev'", specifier = "==27.0.1.20261122" },
     { name = "types-requests", marker = "extra == 'dev'", specifier = "==2.33.0.20261030" },
 ]
 provides-extras = ["dev"]
@@ -114,11 +114,11 @@ wheels = [
 
 [[package]]
 name = "cachetools"
-version = "8.0.2"
+version = "8.0.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/75/28/eb1ac766e4c0c439506a654186de8e2cfcd99035218a9393986103a0fdf0/cachetools-8.0.2.tar.gz", hash = "sha256:30ac523adfc118b51d2b2e7bad8a0ddb31370dfe2700c7f10ca224f36ccf81e0", size = 51441, upload-time = "2026-11-18T21:18:28.225Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/de/4a/e1204e16df86b6381abdba73cde2e59cda5fbedb110400f335c5dd86fade/cachetools-8.0.3.tar.gz", hash = "sha256:79245d0d90464e29355f13658cd769e57d98ed06242d3c6fbd71796ca0938ef9", size = 52573, upload-time = "2026-11-25T20:20:22.608Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f6/35/0dca79b22cd3ad3fc4bfbd91ea85f259903e7ce5fe956647916df8f691f4/cachetools-8.0.2-py3-none-any.whl", hash = "sha256:502bf3c17c6e35d78ccdaa70da8c7001b28634541f5cde0dee33c93bb252277d", size = 19334, upload-time = "2026-11-18T21:18:26.889Z" },
+    { url = "https://files.pythonhosted.org/packages/31/48/50e8de023394349623d6065fd4a8d2a52cc5cc06d9ac96d0e765a5bf556c/cachetools-8.0.3-py3-none-any.whl", hash = "sha256:08bc12eeb7c7ab68abbe2d64d07fd7923ff532e32ff04ae27d22add1c5e8a5f9", size = 19606, upload-time = "2026-11-25T20:20:21.354Z" },
 ]
 
 [[package]]
@@ -948,15 +948,15 @@ wheels = [
 
 [[package]]
 name = "pytest-env"
-version = "1.8.7"
+version = "1.8.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pytest" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/17/b4/5fa05af040ae0f3a2c26448bf351e57cd901b757809eeb3636da426535a7/pytest_env-1.8.7.tar.gz", hash = "sha256:917e169e829e328aca7cbe0426801672f1243a7b03bbbccd687490d2a3c6725e", size = 61904, upload-time = "2026-11-19T21:39:27.335Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4b/eb/7f7b1d8e7f2cef60f10a2455bc778ae13468adacc8866642738b987de510/pytest_env-1.8.8.tar.gz", hash = "sha256:5ff0688eb64b43edc4e0a3b2c3e7931f76a5f2859d755ae9ddfe10851e41ceef", size = 62743, upload-time = "2026-11-23T19:21:02.461Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a6/0e/25f006ef702ad0cf98bd012ed424e7da659f7d100252216999f516ce7fb9/pytest_env-1.8.7-py3-none-any.whl", hash = "sha256:7093379c9c5003cdf11d140d23f3cd28c31734407f666e0992726cb3a3b09df7", size = 64440, upload-time = "2026-11-19T21:39:25.987Z" },
+    { url = "https://files.pythonhosted.org/packages/b7/d7/d03444d97cf6eb4992a970535b50fae2195456b476f12378be1f6d2efee1/pytest_env-1.8.8-py3-none-any.whl", hash = "sha256:fa2ca73225081b7c926be23ca77716427377ea898afcaa02ca25d50a6e94f816", size = 64721, upload-time = "2026-11-23T19:21:01.252Z" },
 ]
 
 [[package]]
@@ -1032,16 +1032,16 @@ wheels = [
 
 [[package]]
 name = "qbittorrent-api"
-version = "2026.10.1"
+version = "2026.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "requests" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/48/5b/9d8b20d8a84ace25f235323756d3c8aa345576c428fdacabc50360dcd9ee/qbittorrent_api-2026.10.1.tar.gz", hash = "sha256:70a66abf381170256240e188c825634849fd02eb2ec40bf6e157a2df8f5d484b", size = 1458161, upload-time = "2026-10-21T05:50:00.639Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cf/56/66134d5013c0f1a9f9a313bdb6d5b69712e4f9e324af1ed976c4c29dee50/qbittorrent_api-2026.11.0.tar.gz", hash = "sha256:dca07273d40b8cab139320ce03f06c7c879f81359e2578f89eb91a736dbf14d8", size = 1466001, upload-time = "2026-11-25T05:31:13.004Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b1/7b/f1620a59a280dc7b73cc316bca287648ebd6ed6e3eda3938cfe5acc92a3a/qbittorrent_api-2026.10.1-py3-none-any.whl", hash = "sha256:e1caf4359eb8b6b129fa50bfe3ffae720d29eb806f51325565198c37a158469c", size = 74079, upload-time = "2026-10-21T05:49:59.167Z" },
+    { url = "https://files.pythonhosted.org/packages/13/2d/03467246a64ff7bf26099f4afa4fa5880cdefcabd49b50fa3e3c072e0644/qbittorrent_api-2026.11.0-py3-none-any.whl", hash = "sha256:c4ba7e5f24ebbe0a7232f8a11d77e3cb5dcddd38e8dc5a7b8defe8d986ea0199", size = 74164, upload-time = "2026-11-25T05:31:11.477Z" },
 ]
 
 [[package]]
@@ -1205,11 +1205,11 @@ wheels = [
 
 [[package]]
 name = "types-gunicorn"
-version = "26.2.0.20261008"
+version = "27.0.1.20261122"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ef/f6/6a7e21a80514e7ea5a1b218cfdcf4088a292a9a2d52a7ae92c2973064cbc/types_gunicorn-26.2.0.20261008.tar.gz", hash = "sha256:8472f71129be5b90527b948cfbff643a6e8f887ea5b5dffacc446df0ba664ccb", size = 36182, upload-time = "2026-10-08T08:06:26.782Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4f/f6/2b240bdc720c2eabdbda7461f7bada021838d59aae75fc61c57f1ef808f1/types_gunicorn-27.0.1.20261122.tar.gz", hash = "sha256:afc938016ad51dc278c05e3d8ddbb5b37599bd98f4831eed1f2f233132b34fde", size = 37503, upload-time = "2026-11-22T08:59:30.651Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/14/78e2b07d1e30402f355e90f92c1d704212a76c08b6e372bf1b36a37075e4/types_gunicorn-26.2.0.20261008-py3-none-any.whl", hash = "sha256:88f43f742983c259ad0be5505f8c2778feaeae25a4824efc9069b83fc056f672", size = 54422, upload-time = "2026-10-08T08:06:25.857Z" },
+    { url = "https://files.pythonhosted.org/packages/b6/b2/d52802cd4325a3026e3a926167f9b9c140fe8e0446b26b00e85871da4661/types_gunicorn-27.0.1.20261122-py3-none-any.whl", hash = "sha256:b449862ad37015d74c32075d6ea55d034583868562e45f77cd5cbf1442cc410d", size = 56398, upload-time = "2026-11-22T08:59:29.846Z" },
 ]
 
 [[package]]
